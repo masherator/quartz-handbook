@@ -1,11 +1,6 @@
 ---
-title: Welcome to The LBC Handbook
+title: Welcome to Quartz
 ---
 
-## Handbook 
-
-This is the digital version of the LBC Handbook. This will cover the most up to date procedures and recipes for quick reference.
-
-## Docs
-
+This is a blank Quartz installation.
 See the [documentation](https://quartz.jzhao.xyz) for how to get started.
