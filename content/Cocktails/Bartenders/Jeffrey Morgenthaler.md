@@ -1,0 +1,1 @@
+Author of  *The Bar Book* where he details his work at several Oregon cocktail bars. 
